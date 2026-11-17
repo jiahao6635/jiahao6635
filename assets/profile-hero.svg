@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+<title id="title">Jiahao — AI engineer and open-source builder</title>
+<desc id="desc">A dark navy engineering canvas with cyan and violet connected nodes. Building useful AI, one verified change at a time.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080e1d"/><stop offset="1" stop-color="#18233f"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#55e8d2"/><stop offset="1" stop-color="#a295ff"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#839bc4" stroke-opacity=".08"/></pattern>
+</defs>
+<rect width="1200" height="400" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="400" rx="24" fill="url(#grid)"/>
+<path d="M760 340L865 235L1015 290L1125 150M800 110L865 235L1015 95L1125 150M1015 95V290" fill="none" stroke="url(#accent)" stroke-width="2" opacity=".5"/>
+<circle cx="980" cy="205" r="135" fill="none" stroke="#7c8fab" opacity=".12"/>
+<circle cx="980" cy="205" r="170" fill="none" stroke="#7c8fab" opacity=".08"/>
+<g fill="#0c1629" stroke="url(#accent)" stroke-width="2">
+<rect x="836" y="206" width="58" height="58" rx="16"/><rect x="994" y="74" width="42" height="42" rx="12"/><rect x="994" y="269" width="42" height="42" rx="12"/><circle cx="1125" cy="150" r="15"/><circle cx="800" cy="110" r="8"/><circle cx="760" cy="340" r="8"/>
+</g>
+<path d="M852 235l9-9m-9 9 9 9m17-18 9 9-9 9" fill="none" stroke="#55e8d2" stroke-width="2"/>
+<rect x="60" y="57" width="28" height="3" rx="1.5" fill="#55e8d2"/>
+<text x="102" y="65" fill="#a8b6cf" font-family="monospace" font-size="14" letter-spacing="3">JIAHAO / OPEN-SOURCE BUILDER</text>
+<text x="56" y="160" fill="#f3f6ff" font-family="Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="-3">Build useful AI.</text>
+<text x="60" y="205" fill="#b9c8e3" font-family="Arial, sans-serif" font-size="23">One verified change at a time.</text>
+<g font-family="monospace" font-size="13" fill="#dbe6ff">
+<rect x="60" y="245" width="100" height="30" rx="15" fill="#20344a"/><text x="79" y="265">AGENTS</text>
+<rect x="172" y="245" width="125" height="30" rx="15" fill="#25324a"/><text x="190" y="265">AI SYSTEMS</text>
+<rect x="309" y="245" width="130" height="30" rx="15" fill="#302e4c"/><text x="326" y="265">OPEN SOURCE</text>
+</g>
+<path d="M60 322H680" stroke="#29364e"/>
+<text x="60" y="353" fill="#88a0c1" font-family="monospace" font-size="13">REPRODUCE → BUILD → VERIFY → CONTRIBUTE</text>
+<rect x="0" y="393" width="1200" height="7" fill="url(#accent)"/>
+</svg>
