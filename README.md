@@ -21,6 +21,13 @@ Building practical AI applications, reliable infrastructure, and better develope
 
 </div>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/neon-trace-dark.svg">
+    <img src="./assets/neon-trace-light.svg" width="100%" alt="Neon Trace: an animated snake traverses Jiahao’s GitHub contribution calendar">
+  </picture>
+</p>
+
 ---
 
 ## ⚡ What I build
