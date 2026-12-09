@@ -226,6 +226,7 @@
 <rect x="838.5" y="93.5" width="11" height="11" rx="2.6" fill="#8472ed" class="still"/>
 <rect x="854.5" y="93.5" width="11" height="11" rx="2.6" fill="#202943"/>
 <rect x="870.5" y="93.5" width="11" height="11" rx="2.6" fill="#202943"/>
+<rect x="870.5" y="109.5" width="11" height="11" rx="2.6" fill="#202943"/>
 <rect x="854.5" y="109.5" width="11" height="11" rx="2.6" fill="#27496c" class="motion"><animate attributeName="opacity" dur="34s" repeatCount="indefinite" values="1;1;.12;.12" keyTimes="0;0.43245;0.43945;1"/></rect>
 <rect x="854.5" y="109.5" width="11" height="11" rx="2.6" fill="#27496c" class="still"/>
 <rect x="838.5" y="109.5" width="11" height="11" rx="2.6" fill="#202943"/>
