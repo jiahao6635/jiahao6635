@@ -365,6 +365,7 @@
 <rect x="838.5" y="125.5" width="11" height="11" rx="2.6" fill="#dbe2f5"/>
 <rect x="854.5" y="125.5" width="11" height="11" rx="2.6" fill="#a8cfed" class="motion"><animate attributeName="opacity" dur="34s" repeatCount="indefinite" values="1;1;.12;.12" keyTimes="0;0.70890;0.71590;1"/></rect>
 <rect x="854.5" y="125.5" width="11" height="11" rx="2.6" fill="#a8cfed" class="still"/>
+<rect x="870.5" y="125.5" width="11" height="11" rx="2.6" fill="#dbe2f5"/>
 <rect x="854.5" y="141.5" width="11" height="11" rx="2.6" fill="#dbe2f5"/>
 <rect x="838.5" y="141.5" width="11" height="11" rx="2.6" fill="#a8cfed" class="motion"><animate attributeName="opacity" dur="34s" repeatCount="indefinite" values="1;1;.12;.12" keyTimes="0;0.72255;0.72955;1"/></rect>
 <rect x="838.5" y="141.5" width="11" height="11" rx="2.6" fill="#a8cfed" class="still"/>
