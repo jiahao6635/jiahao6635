@@ -493,6 +493,7 @@
 <rect x="838.5" y="157.5" width="11" height="11" rx="2.6" fill="#8b74df" class="motion"><animate attributeName="opacity" dur="34s" repeatCount="indefinite" values="1;1;.12;.12" keyTimes="0;0.99217;0.99900;1"/></rect>
 <rect x="838.5" y="157.5" width="11" height="11" rx="2.6" fill="#8b74df" class="still"/>
 <rect x="854.5" y="157.5" width="11" height="11" rx="2.6" fill="#dbe2f5"/>
+<rect x="870.5" y="157.5" width="11" height="11" rx="2.6" fill="#dbe2f5"/>
 <rect x="28" y="194" width="864" height="3" rx="1.5" fill="#dbe2f5"/><rect class="motion" x="28" y="194" height="3" rx="1.5" fill="url(#signal)"><animate attributeName="width" from="0" to="864" dur="34s" repeatCount="indefinite"/></rect>
 <text x="28" y="213" fill="#575888" font-size="10" letter-spacing="1.2">GITHUB CONTRIBUTION GRID</text><text x="892" y="213" text-anchor="end" fill="#575888" font-size="10" letter-spacing="1.1">JIAHAO6635 / ARCADE MODE</text>
 <g class="motion" visibility="hidden"><set attributeName="visibility" to="visible" begin="0.730s"/><animateMotion dur="34s" begin="0.730s" repeatCount="indefinite" rotate="auto" calcMode="paced"><mpath xlink:href="#snake-track"/></animateMotion>
